@@ -1,7 +1,11 @@
 # ScreenPulse web
 
-Published browser build of ScreenPulse. This repository contains only the website files and its GitHub Pages deployment workflow; development source is maintained separately.
+Browser app: https://vdehdari.github.io/screenpulse-web/
 
-The browser app offers local text recognition, reviewed contact/calendar files, file backups and browser privacy controls. See the in-app browser feature guide for platform differences.
+On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
-The website is deployed after its tested build is published here.
+The published app includes local printed-English OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
+
+This repository contains only the compiled website in `site/`, licensing notices, a live-site check and its GitHub Pages deployment workflow. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
+
+`site/build.json` records the source revision, version, base path and build time. The deployment workflow verifies the actual published welcome screen and runs OCR on the bundled fictional receipt after publication.

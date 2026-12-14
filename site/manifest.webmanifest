@@ -1,0 +1,19 @@
+{
+  "name": "ScreenPulse",
+  "short_name": "ScreenPulse",
+  "description": "Capture, review and organize useful information.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#184b3d",
+  "background_color": "#f8f7f2",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
