@@ -1,0 +1,46 @@
+name: Publish ScreenPulse website
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Upload the tested browser build
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the pinned live-site browser checker
+        run: |
+          npm install --prefix "$RUNNER_TEMP/screenpulse-smoke" --no-save --package-lock=false @playwright/test@1.55.1
+          node "$RUNNER_TEMP/screenpulse-smoke/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Verify the published app and real browser OCR
+        env:
+          NODE_PATH: ${{ runner.temp }}/screenpulse-smoke/node_modules
+          SCREENPULSE_LIVE_URL: ${{ steps.publish.outputs.page_url }}
+        run: node scripts/check-site.cjs

@@ -1,0 +1,10 @@
+ScreenPulse browser OCR runs locally in your browser. Images are not uploaded.
+
+Tesseract.js and tesseract.js-core: Apache License 2.0. See the accompanying license and bundled dependency notice files.
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+
+English trained data is distributed by @tesseract.js-data/eng; see ENGLISH-DATA-PACKAGE.json and ENGLISH-DATA-README.md.
+https://github.com/naptha/tessdata
+https://github.com/tesseract-ocr/tessdata_best
+The language package declares MIT; upstream Tesseract trained data is distributed under Apache License 2.0.
