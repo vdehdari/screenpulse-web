@@ -25,8 +25,15 @@ async function main(){
   const chooser=page.waitForEvent('filechooser');
   await page.getByRole('button',{name:'Add screenshot',exact:true}).click();
   await(await chooser).setFiles(receipt);
-  await page.getByRole('button',{name:'Read image text',exact:true}).click();
-  await expect(page.getByLabel('Screenshot text or note',{exact:true})).toHaveValue(/TOTAL[\s\S]*105[.,]00/i,{timeout:90000});
+  await expect(page.getByText('CAD 105.00',{exact:true})).toBeVisible({timeout:90000});
+  await expect(page.getByRole('switch',{name:'File in Receipts'})).toBeChecked();
+  await expect(page.getByText('Oct 1, 2026',{exact:true})).toBeVisible();
+  await expect(page.getByRole('textbox')).toHaveCount(0);
+  await page.getByRole('button',{name:'Save capture',exact:true}).click();
+  await expect(page.getByText('Saved to your inbox.',{exact:true})).toBeVisible();
+  await page.reload();
+  await page.getByRole('tab',{name:'Inbox',exact:true}).click();
+  await expect(page.getByRole('button',{name:/Open Fern Supplies/})).toBeVisible();
   assert.deepEqual(errors,[],'The live app raised a browser error');
   console.log(`Live app and self-hosted OCR verified: ${url} (source ${expected.sourceCommit})`);
  }finally{await browser.close();}
