@@ -26,6 +26,9 @@ async function main(){
   await page.getByRole('button',{name:'Add screenshot',exact:true}).click();
   await(await chooser).setFiles(receipt);
   await expect(page.getByText('CAD 105.00',{exact:true})).toBeVisible({timeout:90000});
+  await expect(page.getByRole('button',{name:'Receipt',exact:true})).toHaveAttribute('aria-pressed','true');
+  await expect(page.getByRole('button',{name:'Event',exact:true})).toBeVisible();
+  await expect(page.getByRole('button',{name:'Edit Total',exact:true})).toContainText('105.00');
   await expect(page.getByRole('switch',{name:'File in Receipts'})).toBeChecked();
   await expect(page.getByText('Oct 1, 2026',{exact:true})).toBeVisible();
   await expect(page.getByRole('textbox')).toHaveCount(0);
@@ -33,7 +36,12 @@ async function main(){
   await expect(page.getByText('Saved to your inbox.',{exact:true})).toBeVisible();
   await page.reload();
   await page.getByRole('tab',{name:'Inbox',exact:true}).click();
-  await expect(page.getByRole('button',{name:/Open Fern Supplies/})).toBeVisible();
+  await expect(page.getByRole('button',{name:/^Open Receipt · Oct 1$/})).toBeVisible();
+  await page.getByRole('tab',{name:'Settings',exact:true}).click();
+  const about=page.getByRole('button',{name:'About ScreenPulse',exact:true});
+  await expect(about).toContainText('Version '+expected.version+' · Build '+expected.build);
+  await about.click();
+  await expect(page.getByText('ScreenPulse '+expected.version+' (build '+expected.build+') · Web · '+expected.sourceCommit.slice(0,8),{exact:true})).toBeVisible();
   assert.deepEqual(errors,[],'The live app raised a browser error');
   console.log(`Live app and self-hosted OCR verified: ${url} (source ${expected.sourceCommit})`);
  }finally{await browser.close();}
