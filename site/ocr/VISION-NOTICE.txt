@@ -1,0 +1,10 @@
+ScreenPulse uses the TensorFlow Lite EfficientDet-Lite0 object detector trained on COCO.
+Google LLC, TensorFlow authors. Apache License 2.0. See VISION-LICENSE.txt.
+Original unmodified detection metadata model
+https://storage.googleapis.com/download.tensorflow.org/models/tflite/task_library/object_detection/android/lite-model_efficientdet_lite0_detection_metadata_1.tflite
+SHA-256 2e04c53bfeac0ac2a30c057c7e2a777594ce39baaac35a92f74fb1e8c4fc4e0b
+TensorFlow.js core 4.9.0 and TensorFlow.js TFLite 0.0.1-alpha.10
+Copyright Google LLC and the TensorFlow authors. Apache License 2.0.
+https://github.com/tensorflow/tfjs
+https://github.com/tensorflow/tfjs/tree/master/tfjs-tflite
+The detector runs locally. No photo upload is needed.
