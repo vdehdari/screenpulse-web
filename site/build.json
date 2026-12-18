@@ -1,7 +1,7 @@
 {
-  "version": "1.17.0",
-  "build": 18,
-  "sourceCommit": "fafd558febf8cba1c212974fb2128b9a6da44e00",
+  "version": "1.18.0",
+  "build": 19,
+  "sourceCommit": "d22ccc2fe6e9c04136507465f84c384e5adf8f07",
   "basePath": "/screenpulse-web",
-  "builtAt": "2026-12-18T13:19:50.371Z"
+  "builtAt": "2026-12-18T23:16:23.404Z"
 }
