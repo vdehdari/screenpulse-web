@@ -8,7 +8,20 @@ On iPhone, open the website in Safari and choose **Share → Add to Home Screen*
 
 **Event** is for something you attend. **Reminder** is for a task or deadline. A document with a labeled expiry date suggests a reminder for that date. Check any ambiguous dates before saving. A coverage certificate with only an effective date stays a note.
 
-For an appointment with a date, choose **Save & add to Calendar**. For a named contact, choose **Save & add to Contacts**. Check the details and confirm, then open the downloaded file and finish importing it in the destination app. **Save capture** keeps the card in ScreenPulse without exporting it. You can export from the saved card later.
+**Schedules** appear under Event when a photo contains several separate activities. Check the full dates, times and locations. Tap a pencil to correct a row, uncheck anything you want to skip and select an alert. Past events and start times already in your active library are unchecked by default. If a row is missing, use **Add missing event**. For a single result use **Add another event** to build a list manually.
+
+**Save & add to Calendar** prepares one .ics file for the selected events. Open it in a compatible calendar, or use **Settings → Import & export → Import** in Google Calendar on a computer. Check the events and notifications before accepting. For a Google Calendar draft on a phone, open a single event. **Save as plan** keeps the events together in Plans without exporting. The first selected card holds the original photos and transcript. **Export plan calendar** can prepare the reviewed events again and includes their notes.
+
+**Quick Review** shows editable fields and photo thumbnails. Select **More fields** to add optional details. Use **Cancel upload** if a browser file chooser closes without a selection, or **Close upload** to leave the photo review without saving.
+
+**Remind me** shows the proposed alert time on a Reminder. Tap it to pick a time from **At time** to **1 week before**, or choose **None**. A saved preference takes priority. Otherwise, a deadline more than a week away suggests a week, and nearer deadlines suggest a shorter interval. Dates without a time use 9 AM in the card’s time zone. Check the preview and correct the date if the alert has already passed.
+
+Choose **Save & add to Calendar** on a dated reminder or appointment. Check the title, date and location, then choose one destination.
+
+- **Confirm & add to Calendar** prepares an .ics file. Open it in your phone calendar, check its alert and save. The calendar controls whether it imports and delivers the alert.
+- **Open Google Calendar** sends the displayed title, schedule, time zone and location to Google. The link cannot set a notification. Choose the indicated notification in Google Calendar and save there. Enable calendar notifications on your phone.
+
+**Save capture** keeps the card in ScreenPulse. To change timing later, open the saved reminder and tap **Remind me**. Changes in ScreenPulse do not update calendar entries already imported. Browser notices require a reviewed card, the deadline setting and an open, visible app. For a contact, choose **Save & add to Contacts** and confirm the import in Contacts.
 
 Tap a suggested time to correct it or enter a range. You can keep a time without a date and choose a day later. Parking passes can include a plate, zone, space and expiry. Switch categories during photo review without losing your corrections. **Preview sharing** on the review screen or a saved capture lets you select fields and edit the final message. Check it for personal details before sending.
 
