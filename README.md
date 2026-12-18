@@ -4,11 +4,31 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
+## Watch and Plans
+
+**Watch** brings automatic flight checks and price tracking together. Use **Flights** for saved boarding passes or **Prices** to compare a product and track an exact option. **Pin a card** adds any other active card for manual follow-up. Open the card to unpin it. Pinning does not start a network request. Automatic checks have separate controls on the flight or product.
+
+**Plans → Schedule** puts events, travel, bills and reminders in date order. Check **No date** for missing dates or **Past** for completed events. **Trips** groups travel cards and saved itineraries. Tap **New trip** to choose cards for a trip. **Collections** holds custom bundles, receipt folders and shared plans when connected.
+
+## Flights, Today and Settings
+
+Tap **Today** for due and overdue cards, **To review** for active cards that need attention, or **In your inbox** for all active captures. Tap a result for the full card and its photos.
+
+A boarding pass can show boarding time separately from departure. Check the flight number, date, airport codes and time zone before saving. If only boarding appears, the calendar entry uses that time. On an older date-only flight, **Review time from pass** can recover a missing time from the saved text. Confirm the suggestion to change the card. Existing calendar entries stay unchanged.
+
+**Check flight automatically** is on for eligible new passes. Switch it off before saving to keep the flight number offline. For an existing flight, turn it on from the saved card. The app requests a public flight page from flight-status.com through Jina Reader using the airline code and flight number. The date and route are matched on your device. Your photo, passenger details and extracted text stay on the device. These services can see your IP address and the number you look up.
+
+While ScreenPulse is open and connected, checks run about every 10 minutes on the departure day and into the following day for late flights. ScreenPulse rechecks when you return and stops automatic checks on confirmed cancellation, departure or arrival. There are no closed-app push alerts. Reports are unofficial and can be delayed or unavailable. Always follow the airline’s check-in and boarding instructions.
+
+Find **Reminders & alerts**, **Storage & recovery** and **Help & advanced** in Settings. Open **Inbox → Library tools** for shopping lists, organization rules, duplicates, Recently Deleted and exports.
+
+## Photo storage
+
 **Settings → Save photo space** is on by default. ScreenPulse reads your selected photo before reducing the size of the copy saved on a card. It tries images of 512 KiB or larger and uses a smaller copy only when that saves at least 10%. Small images, transparent artwork and unsupported conversions keep their original bytes. The photo library and previously saved cards are unchanged. Turn the switch off before importing anything that requires an exact copy. Backups and exports use the copy saved on the card. Import queues can temporarily use the full file until review or analysis finishes.
 
 **Travel** organizes flight, boarding pass and hotel details. Check the departure or check-in date, local time zone, gate, seat and check-out field. An imported time uses the displayed time zone. Check the local departure time before exporting to Calendar.
 
-**Bill** tracks a payment or subscription locally. Check the amount, provider, date and billing cycle. **Plans → Saved dates** shows the next recorded dates and totals for reviewed bills by currency. **Mark paid** records one payment and advances one cycle, even if another payment is overdue. No money moves. Open **Payment history** to undo the last entry. Re-export the next date to Calendar if you want another phone alert.
+**Bill** tracks a payment or subscription locally. Check the amount, provider, date and billing cycle. **Plans → Schedule → Bills** shows the next recorded dates and totals for reviewed bills by currency. **Mark paid** records one payment and advances one cycle, even if another payment is overdue. No money moves. Open **Payment history** to undo the last entry. Re-export the next date to Calendar if you want another phone alert.
 
 **Receipt** can suggest return and warranty deadlines from printed dates or explicit policy periods and a purchase date. Check the terms and correct the fields, then turn on **Add deadline reminders** to create local reminders. Open a saved receipt to edit dates later. Unconfirmed dates are excluded from deadline searches.
 
@@ -50,7 +70,7 @@ Open **Settings → About ScreenPulse** to see the version, build number and sho
 - **Check scan sources** opens field ratings during photo review. Tap a field to see the original, with a close-up when its location is available. A strong reading can still be wrong. Use **Edit details** to correct it.
 - After saving a matching update, open **Review changes**. Compare the two cards, keep the existing time or select a new one, then confirm **Combine cards**. The original keeps its edits, attachments and update history. The second card moves to Archived. Check Calendar separately if you already added the event. Importing another calendar file can create a duplicate.
 - **Find my car → Pin my location** uses your position at the time you tap it. Save the pin only if you are beside your car. GPS can drift indoors, so keep the garage and level photos. You can enter coordinates by hand or remove the pin. Opening walking directions sends the destination to the selected map provider.
-- **Plans → Review itinerary** suggests groups of travel cards with a matching reference or shared location clues and nearby dates. Check each stop and rename the trip before saving it. Later bookings can be added to the same itinerary.
+- **Plans → Trips → Review itinerary** suggests groups of travel cards with a matching reference or shared location clues and nearby dates. Check each stop and rename the trip before saving it. Later bookings can be added to the same itinerary.
 - **Preview sharing → Hide sensitive lines** removes flagged lines from a message. For a photo, choose **Share a redacted copy → Hide sensitive details**, check the masks and generate a flattened preview. Detection can miss names, QR codes and barcodes. Cover missed areas by hand. The original stays unchanged.
 
 ## Review photo titles
@@ -63,7 +83,7 @@ In **Settings → File backup & restore**, choose **Make available offline** whi
 
 Choose **Create encrypted backup** and save the downloaded file outside this site. Keep the passphrase separately. To restore, use **Choose backup file**, unlock it in the web app, review the counts and confirm the merge. The passphrase cannot be recovered. **Download backup file** creates an unencrypted copy. Both formats include saved pins and can omit photos over the 30 MB encoded image budget. Check the omission notice and keep original photos separately. Today reminds you weekly after a complete file is prepared. Only you can verify where the download was saved.
 
-The published app includes local printed-English OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
+The published app includes local printed-English OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
 
 This repository contains only the compiled website in `site/`, licensing notices, a live-site check and its GitHub Pages deployment workflow. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
 
