@@ -4,7 +4,17 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
-**Add screenshot** reads a picture on your device. ScreenPulse highlights its best match among ten category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it, or open **Edit details** for optional fields. **Add photos** combines another angle or a close-up with the same card.
+**Settings → Save photo space** is on by default. ScreenPulse reads your selected photo before reducing the size of the copy saved on a card. It tries images of 512 KiB or larger and uses a smaller copy only when that saves at least 10%. Small images, transparent artwork and unsupported conversions keep their original bytes. The photo library and previously saved cards are unchanged. Turn the switch off before importing anything that requires an exact copy. Backups and exports use the copy saved on the card. Import queues can temporarily use the full file until review or analysis finishes.
+
+**Travel** organizes flight, boarding pass and hotel details. Check the departure or check-in date, local time zone, gate, seat and check-out field. An imported time uses the displayed time zone. Check the local departure time before exporting to Calendar.
+
+**Bill** tracks a payment or subscription locally. Check the amount, provider, date and billing cycle. **Plans → Saved dates** shows the next recorded dates and totals for reviewed bills by currency. **Mark paid** records one payment and advances one cycle, even if another payment is overdue. No money moves. Open **Payment history** to undo the last entry. Re-export the next date to Calendar if you want another phone alert.
+
+**Receipt** can suggest return and warranty deadlines from printed dates or explicit policy periods and a purchase date. Check the terms and correct the fields, then turn on **Add deadline reminders** to create local reminders. Open a saved receipt to edit dates later. Unconfirmed dates are excluded from deadline searches.
+
+**Today → Ask my cards** understands questions such as “What expires next month?”, “Bills due this month” and “When is my next flight?”. Searches use the dates and details stored on this device.
+
+**Add screenshot** reads a picture on your device. ScreenPulse highlights its best match among twelve category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it, or open **Edit details** for optional fields. **Add photos** combines another angle or a close-up with the same card.
 
 **Event** is for something you attend. **Reminder** is for a task or deadline. A document with a labeled expiry date suggests a reminder for that date. Check any ambiguous dates before saving. A coverage certificate with only an effective date stays a note.
 
