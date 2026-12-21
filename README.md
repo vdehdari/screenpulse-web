@@ -4,11 +4,21 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
+## Finding and managing cards
+
+The four tabs are **Today**, **Inbox**, **Plans** and **Watch**. Tap the gear for **Settings**. The magnifying glass searches across the library. The search field in **Inbox** narrows the current list. Switch between gallery and list or use **Filter & sort**. Filters and layout persist on this device. **Reset filters** returns to all active cards. Back returns to your previous position.
+
+Tap a card for its main action, **Edit** or **Share**. The **…** button opens **More actions** with other tools and the scan evidence. During photo review use **More options** to inspect extracted text, add tags or adjust the image. For imports, bulk organization and weekly review, use **Library tools** under the **…** in Inbox.
+
+**To delete a saved card**, touch and hold its photo or row, then check the title and number of photos and choose **Move to Recently Deleted**. On a computer you can right-click or press Delete while the card has focus. You can also open the card and use **… → Delete card**. All photos on the card, extracted text and saved details move together. Originals on your device and contacts or events already exported to another app stay in place.
+
+Tap **Undo** immediately or go to **Inbox → … → Recently Deleted** within 30 days. Restore returns the card to its previous collections when they still exist. To remove the stored card sooner, use **Permanently delete** there. Previously exported backup files remain separate.
+
 ## Watch and Plans
 
-**Watch** brings automatic flight checks and price tracking together. Use **Flights** for saved boarding passes or **Prices** to compare a product and track an exact option. **Pin a card** adds any other active card for manual follow-up. Open the card to unpin it. Pinning does not start a network request. Automatic checks have separate controls on the flight or product.
+**Watch** brings automatic flight checks and price tracking together. Use **Flights** for saved boarding passes or **Prices** to compare a product and track an exact option. **Pin a card** adds any other active card for manual follow-up. Open the card and choose **… → Unpin from Watch**. Check **Needs attention** and **Updated** first. Pinning does not start a network request. Automatic checks have separate controls on the flight or product.
 
-**Plans → Schedule** puts events, travel, bills and reminders in date order. Check **No date** for missing dates or **Past** for completed events. **Trips** groups travel cards and saved itineraries. Tap **New trip** to choose cards for a trip. **Collections** holds custom bundles, receipt folders and shared plans when connected.
+**Plans → Schedule** groups events, travel, bills and reminders by day with overdue reminders first. Check **No date** for missing dates or **Past** for completed events. **Trips** groups travel cards and saved itineraries. Tap **New trip** to choose cards for a trip. **Collections** holds custom bundles, receipt folders and shared plans when connected.
 
 ## Flights, Today and Settings
 
@@ -34,7 +44,7 @@ Find **Reminders & alerts**, **Storage & recovery** and **Help & advanced** in S
 
 **Today → Ask my cards** understands questions such as “What expires next month?”, “Bills due this month” and “When is my next flight?”. Searches use the dates and details stored on this device.
 
-**Add screenshot** reads a picture on your device. ScreenPulse highlights its best match among twelve category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it, or open **Edit details** for optional fields. **Add photos** combines another angle or a close-up with the same card.
+**Add photo** reads a picture on your device. ScreenPulse highlights its best match among twelve category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it, or open **Edit details** for optional fields. **Add photos** combines another angle or a close-up with the same card.
 
 **Event** is for something you attend. **Reminder** is for a task or deadline. A document with a labeled expiry date suggests a reminder for that date. Check any ambiguous dates before saving. A coverage certificate with only an effective date stays a note.
 
@@ -51,7 +61,7 @@ Choose **Save & add to Calendar** on a dated reminder or appointment. Check the 
 - **Confirm & add to Calendar** prepares an .ics file. Open it in your phone calendar, check its alert and save. The calendar controls whether it imports and delivers the alert.
 - **Open Google Calendar** sends the displayed title, schedule, time zone and location to Google. The link cannot set a notification. Choose the indicated notification in Google Calendar and save there. Enable calendar notifications on your phone.
 
-**Save capture** keeps the card in ScreenPulse. To change timing later, open the saved reminder and tap **Remind me**. Changes in ScreenPulse do not update calendar entries already imported. Browser notices require a reviewed card, the deadline setting and an open, visible app. For a contact, choose **Save & add to Contacts** and confirm the import in Contacts.
+**Save** keeps the card in ScreenPulse. To change timing later, open the saved reminder and tap **Remind me**. Changes in ScreenPulse do not update calendar entries already imported. Browser notices require a reviewed card, the deadline setting and an open, visible app. For a contact, choose **Save & add to Contacts** and confirm the import in Contacts.
 
 Tap a suggested time to correct it or enter a range. You can keep a time without a date and choose a day later. Parking passes can include a plate, zone, space and expiry. Switch categories during photo review without losing your corrections. **Preview sharing** on the review screen or a saved capture lets you select fields and edit the final message. Check it for personal details before sending.
 
@@ -67,11 +77,11 @@ Open **Settings → About ScreenPulse** to see the version, build number and sho
 
 - **Today → Ask my cards** searches saved text, photo labels, tags and dates on your device. Try “Where did I park?”, “What can I still return?”, “Receipts last month”, “Warranties expiring soon” or “When is my next dentist appointment?” The search understands common English phrases. To find a blue jacket without readable text, add a color or style tag.
 - **Today → Shopping** highlights confirmed return and warranty dates over the next 30 days and lower prices from your last successful checks. **Past events** keeps completed visits out of your action list.
-- **Check scan sources** opens field ratings during photo review. Tap a field to see the original, with a close-up when its location is available. A strong reading can still be wrong. Use **Edit details** to correct it.
+- **More options → Check scan sources** opens field ratings during photo review. Tap a field to see the original, with a close-up when its location is available. A strong reading can still be wrong. Use **Edit details** to correct it.
 - After saving a matching update, open **Review changes**. Compare the two cards, keep the existing time or select a new one, then confirm **Combine cards**. The original keeps its edits, attachments and update history. The second card moves to Archived. Check Calendar separately if you already added the event. Importing another calendar file can create a duplicate.
 - **Find my car → Pin my location** uses your position at the time you tap it. Save the pin only if you are beside your car. GPS can drift indoors, so keep the garage and level photos. You can enter coordinates by hand or remove the pin. Opening walking directions sends the destination to the selected map provider.
 - **Plans → Trips → Review itinerary** suggests groups of travel cards with a matching reference or shared location clues and nearby dates. Check each stop and rename the trip before saving it. Later bookings can be added to the same itinerary.
-- **Preview sharing → Hide sensitive lines** removes flagged lines from a message. For a photo, choose **Share a redacted copy → Hide sensitive details**, check the masks and generate a flattened preview. Detection can miss names, QR codes and barcodes. Cover missed areas by hand. The original stays unchanged.
+- **Preview sharing → Hide sensitive lines** removes flagged lines from a message. For a photo, choose **Share → Share a redacted copy → Hide sensitive details**, check the masks and generate a flattened preview. Detection can miss names, QR codes and barcodes. Cover missed areas by hand. The original stays unchanged.
 
 ## Review photo titles
 

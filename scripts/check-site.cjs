@@ -23,7 +23,7 @@ async function main(){
   const findReceipt=directory=>{for(const entry of fs.readdirSync(directory,{withFileTypes:true})){const file=path.join(directory,entry.name);if(entry.isDirectory()){const found=findReceipt(file);if(found)return found;}else if(/^receipt\..*\.jpg$/.test(entry.name))return file;}};
   const receipt=findReceipt('site/assets');assert(receipt,'The bundled fictional receipt must be present');
   const chooser=page.waitForEvent('filechooser');
-  await page.getByRole('button',{name:'Add screenshot',exact:true}).click();
+  await page.getByRole('button',{name:'Add photo',exact:true}).click();
   await(await chooser).setFiles(receipt);
   await expect(page.getByText('CAD 105.00',{exact:true})).toBeVisible({timeout:90000});
   await expect(page.getByRole('button',{name:'Receipt',exact:true})).toHaveAttribute('aria-pressed','true');
@@ -32,12 +32,12 @@ async function main(){
   await expect(page.getByRole('switch',{name:'File in Receipts'})).toBeChecked();
   await expect(page.getByText('Oct 1, 2026',{exact:true})).toBeVisible();
   await expect(page.getByRole('textbox')).toHaveCount(0);
-  await page.getByRole('button',{name:'Save capture',exact:true}).click();
+  await page.getByRole('button',{name:'Save',exact:true}).click();
   await expect(page.getByText('Saved to your inbox.',{exact:true})).toBeVisible();
   await page.reload();
   await page.getByRole('tab',{name:'Inbox',exact:true}).click();
   await expect(page.getByRole('button',{name:/^Open Receipt · Oct 1$/})).toBeVisible();
-  await page.getByRole('tab',{name:'Settings',exact:true}).click();
+  await page.getByRole('button',{name:'Settings',exact:true}).click();
   const about=page.getByRole('button',{name:'About ScreenPulse',exact:true});
   await expect(about).toContainText('Version '+expected.version+' · Build '+expected.build);
   await about.click();
