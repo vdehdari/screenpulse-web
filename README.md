@@ -4,6 +4,14 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
+## Adding a card
+
+Tap **+** in any tab and select **Choose photo** or **Scan a card or document**. You can also use **Add photo** on Today. For a text-only card, choose **Write a note**.
+
+ScreenPulse highlights a suggested category and fills in the main details. Tap another icon to change the category, then check the details and the **File in** switch before saving. You can switch back without losing your corrections. If the scan misses the text, choose a category and fill in the details yourself.
+
+Tap a value to correct it. Use **Edit details → More fields** for extra information such as receipt tax. **More options** includes tags, scan text and a sharing preview.
+
 ## Finding and managing cards
 
 The four tabs are **Today**, **Inbox**, **Plans** and **Watch**. Tap the gear for **Settings**. The magnifying glass searches across the library. The search field in **Inbox** narrows the current list. Switch between gallery and list or use **Filter & sort**. Filters and layout persist on this device. **Reset filters** returns to all active cards. Back returns to your previous position.
@@ -44,11 +52,11 @@ Find **Reminders & alerts**, **Storage & recovery** and **Help & advanced** in S
 
 **Today → Ask my cards** understands questions such as “What expires next month?”, “Bills due this month” and “When is my next flight?”. Searches use the dates and details stored on this device.
 
-**Add photo** reads a picture on your device. ScreenPulse highlights its best match among twelve category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it, or open **Edit details** for optional fields. **Add photos** combines another angle or a close-up with the same card.
+**Add photo** reads a picture on your device. ScreenPulse highlights its best match among twelve category icons. Tap another icon to see its fields without scanning again. Tap the title or any detail to edit it. **Add photos** combines another angle or a close-up with the same card.
 
 **Event** is for something you attend. **Reminder** is for a task or deadline. A document with a labeled expiry date suggests a reminder for that date. Check any ambiguous dates before saving. A coverage certificate with only an effective date stays a note.
 
-**Schedules** appear under Event when a photo contains several separate activities. Check the full dates, times and locations. Tap a pencil to correct a row, uncheck anything you want to skip and select an alert. Past events and start times already in your active library are unchecked by default. If a row is missing, use **Add missing event**. For a single result use **Add another event** to build a list manually.
+**Schedules** appear under Event when a photo contains several separate activities. Check the full dates, times and locations. Tap a pencil to correct a row, uncheck anything you want to skip and select an alert. Past events and start times already in your active library are unchecked by default. If a row is missing, use **Add missing event**. For a single result use **More options → Add another event** to build a list manually.
 
 **Save & add to Calendar** prepares one .ics file for the selected events. Open it in a compatible calendar, or use **Settings → Import & export → Import** in Google Calendar on a computer. Check the events and notifications before accepting. For a Google Calendar draft on a phone, open a single event. **Save as plan** keeps the events together in Plans without exporting. The first selected card holds the original photos and transcript. **Export plan calendar** can prepare the reviewed events again and includes their notes.
 
@@ -63,7 +71,7 @@ Choose **Save & add to Calendar** on a dated reminder or appointment. Check the 
 
 **Save** keeps the card in ScreenPulse. To change timing later, open the saved reminder and tap **Remind me**. Changes in ScreenPulse do not update calendar entries already imported. Browser notices require a reviewed card, the deadline setting and an open, visible app. For a contact, choose **Save & add to Contacts** and confirm the import in Contacts.
 
-Tap a suggested time to correct it or enter a range. You can keep a time without a date and choose a day later. Parking passes can include a plate, zone, space and expiry. Switch categories during photo review without losing your corrections. **Preview sharing** on the review screen or a saved capture lets you select fields and edit the final message. Check it for personal details before sending.
+Tap a suggested time to correct it or enter a range. You can keep a time without a date and choose a day later. Parking passes can include a plate, zone, space and expiry. Switch categories during photo review without losing your corrections. **More options → Preview sharing** on the review screen or a saved capture lets you select fields and edit the final message. Check it for personal details before sending.
 
 Finished appointments leave Today at the end of the event and remain editable in Inbox. Overdue tasks stay visible.
 
