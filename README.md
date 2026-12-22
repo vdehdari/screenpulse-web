@@ -12,6 +12,10 @@ ScreenPulse highlights a suggested category and fills in the main details. Tap a
 
 Tap a value to correct it. Use **Edit details → More fields** for extra information such as receipt tax. **More options** includes tags, scan text and a sharing preview.
 
+Choose up to 20 pictures together. **One card** reads multiple angles or pages in order. **Separate cards** queues one card per photo. Choose **Start / resume analysis** when ready. Identical pictures in the selection are skipped. A matching file already in your library prompts a warning during review. A crop, re-encoding or a missing original fingerprint can prevent a match.
+
+Frequently used categories appear first after two uses. For a fixed order, switch off **Frequent categories first** in Appearance. During review, tap a flagged amount or date to edit it. **Today → To review → Check dates & amounts** focuses on uncertain values. Open **More fields** for the rest.
+
 ## Finding and managing cards
 
 The four tabs are **Today**, **Inbox**, **Plans** and **Watch**. Tap the gear for **Settings**. The magnifying glass searches across the library. The search field in **Inbox** narrows the current list. Switch between gallery and list or use **Filter & sort**. Filters and layout persist on this device. **Reset filters** returns to all active cards. Back returns to your previous position.
@@ -21,6 +25,10 @@ Tap a card for its main action, **Edit** or **Share**. The **…** button opens 
 **To delete a saved card**, touch and hold its photo or row, then check the title and number of photos and choose **Move to Recently Deleted**. On a computer you can right-click or press Delete while the card has focus. You can also open the card and use **… → Delete card**. All photos on the card, extracted text and saved details move together. Originals on your device and contacts or events already exported to another app stay in place.
 
 Tap **Undo** immediately or go to **Inbox → … → Recently Deleted** within 30 days. Restore returns the card to its previous collections when they still exist. To remove the stored card sooner, use **Permanently delete** there. Previously exported backup files remain separate.
+
+Use **Customize Today** to move or hide sections and restore the default layout. The summary and capture buttons always remain. Look for **Tidy past events** to review older events before archiving them. Select the ones to archive and confirm. Restore cards from **Inbox → Filter & sort → Archive**.
+
+Try “my upcoming appointments”, “reminders tomorrow” or “receipts last month” in Search and Inbox. These questions use saved data locally. **Plans → Trips** suggests parking and reservations with related travel when dates and destinations or booking references match. Check each stop before saving.
 
 ## Watch and Plans
 
@@ -56,6 +64,8 @@ Find **Reminders & alerts**, **Storage & recovery** and **Help & advanced** in S
 
 **Event** is for something you attend. **Reminder** is for a task or deadline. A document with a labeled expiry date suggests a reminder for that date. Check any ambiguous dates before saving. A coverage certificate with only an effective date stays a note.
 
+**Holiday closures** with a printed year support consecutive days. For example, “Closed December 25–26, 2026 & January 1, 2027” gives three separate all-day events. Check each date, select all or just some, then choose **Save & add … to Calendar**. Open the exported calendar file to confirm the import.
+
 **Schedules** appear under Event when a photo contains several separate activities. Check the full dates, times and locations. Tap a pencil to correct a row, uncheck anything you want to skip and select an alert. Past events and start times already in your active library are unchecked by default. If a row is missing, use **Add missing event**. For a single result use **More options → Add another event** to build a list manually.
 
 **Save & add to Calendar** prepares one .ics file for the selected events. Open it in a compatible calendar, or use **Settings → Import & export → Import** in Google Calendar on a computer. Check the events and notifications before accepting. For a Google Calendar draft on a phone, open a single event. **Save as plan** keeps the events together in Plans without exporting. The first selected card holds the original photos and transcript. **Export plan calendar** can prepare the reviewed events again and includes their notes.
@@ -77,7 +87,15 @@ Finished appointments leave Today at the end of the event and remain editable in
 
 Use **Add photos** for more angles on a single card. Repeated files on that card are skipped. Pair garage signs with **Find my car**, or combine a garment and its tag. A reviewed contact or appointment can be saved and exported in one step.
 
-**Save & compare prices** searches a sample of recent products at four Canadian stores. The photos and search terms stay on your device. Confirm currency, variant, shipping and taxes before buying. **Track this option** checks a selected listing while the app is open and catches up when you return. Check **Watch** for price drops. Closed-app alerts are unavailable here.
+**Watch → Prices → Scan product** lets you select a product and its label together. Choose **One card → Save & compare prices**, pick the clearest angle, then choose **Search photo with Google Lens**. Confirm only if you want Google to receive that picture. The browser prepares a copy without original file metadata. Visible details remain in the photo. If Google blocks the upload or a new tab, open Lens and pick the image yourself. **Search Google Shopping** sends just the displayed query to Google. Both services open separately.
+
+**Paste prices** sorts listings locally without an account. Put one store and price on each line, for example `Store A €79,95 | Free shipping | VAT included`. Check the parsed amounts and use **Shipping & tax** to add missing costs in the original currency.
+
+For in-app Google Shopping listings choose **Connect Google prices**, enter your own [SearchApi key](https://www.searchapi.io/users/sign_up) and choose **Compare Google prices**. The displayed search and market go to SearchApi. Keep your key private. It stays in memory for this session. Each search can use one credit. **Check hourly** is optional per product and runs only while open, visible, unlocked and online. Reconnect and enable it again after a reload. Results stay on this device outside backups. Pasted listings require manual updates. New results replace the previous list. Check the timestamp and confirm the exact variant with the retailer.
+
+**Settings → Shopping & currency** controls the display currency (CAD by default) and optional tax rate. Frankfurter supplies reference rates without product details. Complete totals come first, including shipping and any known tax or your estimate on price plus shipping. Enter 0 if tax is included. Incomplete offers follow by item price. Confirm fees and duties at checkout. Use **Add an offer** to record your own verified quotes.
+
+For identifiable items, **Save & compare prices** also searches a sample of recent products at four Canadian stores. The photos and search terms stay on your device. Confirm currency, variant, shipping and taxes before buying. **Track this option** checks a selected listing while the app is open and catches up when you return. Check **Watch** for price drops. Closed-app alerts are unavailable here.
 
 Open **Settings → About ScreenPulse** to see the version, build number and short web revision. **Copy version** gives you a short line for bug reports, even when you are using a saved offline copy.
 
