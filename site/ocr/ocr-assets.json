@@ -14,6 +14,11 @@
       "sha256": "2e04c53bfeac0ac2a30c057c7e2a777594ce39baaac35a92f74fb1e8c4fc4e0b"
     },
     {
+      "path": "efficientnet-lite0.tflite",
+      "bytes": 5434517,
+      "sha256": "bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16"
+    },
+    {
       "path": "tf-core.min.js",
       "bytes": 290421,
       "sha256": "bb576327d3914235390de6adae4f231419e24211dc54e99ede26b596076e4a07"
