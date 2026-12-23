@@ -87,7 +87,9 @@ Finished appointments leave Today at the end of the event and remain editable in
 
 Use **Add photos** for more angles on a single card. Repeated files on that card are skipped. Pair garage signs with **Find my car**, or combine a garment and its tag. A reviewed contact or appointment can be saved and exported in one step.
 
-**Watch → Prices → Scan product** lets you select a product and its label together. Choose **One card → Save & compare prices**. Inspect any angle and edit **Product search**. Include a brand, item type or model number. Tap **Search stores**. You can also select a saved product in Watch.
+In **Watch → Prices → Scan product**, choose a product photo and any other angles or label photos together. They go on one card. Check the suggested **Product search** and tap **Save & compare prices** once to see offers. Use **Edit search & photos** to refine the words and search again. You can also start with a saved product in Watch.
+
+For the best match, include a readable brand or model number. The browser can suggest an item type from appearance when it recognizes one. If the name is missing or too general, enter a more specific description before comparing prices.
 
 Search stays in the app and needs no key. It sends the displayed words to [Shop](https://shop.com) and loads listings and product thumbnails from Shop and Shopify. Your photos stay on this device. Results depend on the marketplace’s public search page and may change or become unavailable. Coverage is limited to returned listings from participating sellers. The search uses text, so check the style, size and condition against your photo. Try **All results** for similar products.
 
@@ -98,6 +100,8 @@ Use **Refresh prices** to check now or opt into **Check hourly** for a saved sea
 Use **Paste prices** for other sellers. Enter one listing per line, for example Shop A €79,95 | Shipping €8 | VAT included. Pasted listings are updated manually. For products with a model number, **Check Canadian catalogues by SKU** offers an additional check against recent items at four stores. **Track this option** follows a particular variant there while the app is open.
 
 Open **Settings → About ScreenPulse** to see the version, build number and short web revision. **Copy version** gives you a short line for bug reports, even when you are using a saved offline copy.
+
+ScreenPulse checks for updates when you open the web app, return to it or reconnect, and every 15 minutes while visible. It checks the new page and app code before reloading. Finish your edits and return to a main tab to let the update apply. You can also use **Check for updates** in **Settings → About ScreenPulse**. If you have an older release without this option, save your work, fully close the app and reopen it online. Keep using the same browser or Home Screen installation. Removing it or clearing website data can erase your cards.
 
 ## Use your saved cards
 
@@ -115,7 +119,7 @@ New photos get a short, editable title based on recognizable subjects, card type
 
 ## Set up offline access and recovery
 
-In **Settings → File backup & restore**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 40 MB of public files including the English text reader and object detector. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
+In **Settings → File backup & restore**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 45 MB of public files including the English text reader and image recognition models. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
 
 Choose **Create encrypted backup** and save the downloaded file outside this site. Keep the passphrase separately. To restore, use **Choose backup file**, unlock it in the web app, review the counts and confirm the merge. The passphrase cannot be recovered. **Download backup file** creates an unencrypted copy. Both formats include saved pins and can omit photos over the 30 MB encoded image budget. Check the omission notice and keep original photos separately. Today reminds you weekly after a complete file is prepared. Only you can verify where the download was saved.
 

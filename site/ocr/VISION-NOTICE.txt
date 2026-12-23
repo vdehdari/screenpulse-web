@@ -8,3 +8,9 @@ Copyright Google LLC and the TensorFlow authors. Apache License 2.0.
 https://github.com/tensorflow/tfjs
 https://github.com/tensorflow/tfjs/tree/master/tfjs-tflite
 The detector runs locally. No photo upload is needed.
+
+Watch uses the unmodified EfficientNet-Lite0 int8 ImageNet classifier from Google MediaPipe.
+Google LLC, TensorFlow authors. Apache License 2.0. See VISION-LICENSE.txt.
+https://storage.googleapis.com/mediapipe-models/image_classifier/efficientnet_lite0/int8/1/efficientnet_lite0.tflite
+SHA-256 bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16
+Inference runs in the browser. User photos stay on the device.
