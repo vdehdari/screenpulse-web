@@ -89,7 +89,9 @@ Use **Add photos** for more angles on a single card. Repeated files on that card
 
 In **Watch → Prices → Scan product**, choose a product photo and any other angles or label photos together. They go on one card. Check the suggested **Product search** and tap **Save & compare prices** once to see offers. Use **Edit search & photos** to refine the words and search again. You can also start with a saved product in Watch.
 
-For the best match, include a readable brand or model number. The browser can suggest an item type from appearance when it recognizes one. If the name is missing or too general, enter a more specific description before comparing prices.
+From **Inbox** or **Today**, select **One card** for multiple angles, then choose **Product**. The browser checks all photos on that card. You can also open a saved product in Watch to check an unnamed card. A readable brand or model number helps distinguish similar styles.
+
+If the app cannot identify the item, tap a suggested type to save and search for that type immediately. To narrow the search, enter a more specific name instead. The regular **Save** button keeps the card without searching.
 
 Search stays in the app and needs no key. It sends the displayed words to [Shop](https://shop.com) and loads listings and product thumbnails from Shop and Shopify. Your photos stay on this device. Results depend on the marketplace’s public search page and may change or become unavailable. Coverage is limited to returned listings from participating sellers. The search uses text, so check the style, size and condition against your photo. Try **All results** for similar products.
 
