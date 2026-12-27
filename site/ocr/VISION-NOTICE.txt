@@ -14,3 +14,9 @@ Google LLC, TensorFlow authors. Apache License 2.0. See VISION-LICENSE.txt.
 https://storage.googleapis.com/mediapipe-models/image_classifier/efficientnet_lite0/int8/1/efficientnet_lite0.tflite
 SHA-256 bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16
 Inference runs in the browser. User photos stay on the device.
+
+Watch compares listing photos with the unmodified MobileNet V3 Small float32 image embedder from Google MediaPipe.
+Google LLC, TensorFlow authors. Apache License 2.0. See VISION-LICENSE.txt.
+https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite
+SHA-256 bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40
+Image embeddings and comparisons run on the device.
