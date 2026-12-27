@@ -19,6 +19,11 @@
       "sha256": "bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16"
     },
     {
+      "path": "mobilenet-v3-small.tflite",
+      "bytes": 4117670,
+      "sha256": "bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40"
+    },
+    {
       "path": "tf-core.min.js",
       "bytes": 290421,
       "sha256": "bb576327d3914235390de6adae4f231419e24211dc54e99ede26b596076e4a07"
