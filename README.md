@@ -8,15 +8,21 @@ On iPhone, open the website in Safari and choose **Share → Add to Home Screen*
 
 Open [ScreenPulse](https://vdehdari.github.io/screenpulse-web/) in Safari. For a Home Screen icon, tap **Share → Add to Home Screen**. Use the same browser or Home Screen app for your saved cards. This option needs no computer, developer membership or weekly signing. ScreenPulse remains a web app.
 
-### Try it without setup
+### Scan with the built-in tools
+
+On **Today**, tap **Add photo** or **Camera**. ScreenPulse reads the picture on your device. Check the category, dates and other fields before saving. For calendar or contact cards, use the Add action. Where supported, the browser offers a share sheet. Otherwise it prepares a calendar (.ics) or contact (.vcf) file. Open the file and confirm in the destination app.
+
+**Apple Shortcuts** is off by default. If you previously enabled it, ScreenPulse keeps your choice. To compare the two workflows, open **Settings** and switch **Apple Shortcuts** on or off under **Advanced**. Turning it off hides the setup and run buttons. Your cards, scan language and any shortcuts you created in the Shortcuts app stay in place.
+
+### Use Live Text without a shortcut
 
 1. Open a picture in **Photos**. If Live Text is available, touch and hold a word or tap the Live Text icon. Select the useful text and tap **Copy**.
-2. Return to ScreenPulse. Tap **+ → Paste scan**. If Safari blocks the clipboard, touch and hold the **Scan text** field and choose **Paste**.
+2. Return to ScreenPulse. Tap **Today → Paste scan**. If Safari blocks the clipboard, touch and hold the **Scan text** field and choose **Paste**.
 3. Tap **Review scan**, correct the category or fields and tap **Save**. This creates a text card without attaching a photo. For a photo card, use **Add photo** instead.
 
 ### Make a reusable scan shortcut
 
-1. Open **Settings → Scanning & Shortcuts** in ScreenPulse. Turn on **iPhone Shortcuts**. Choose **Scan** and tap **Copy name**.
+1. In **Settings**, turn on **Apple Shortcuts** and tap **Shortcut setup**. Choose **Scan** and tap **Copy name**.
 2. Tap **Create in Shortcuts**, or open Apple’s **Shortcuts** app and tap **+**. Name the shortcut **ScreenPulse Scan** exactly.
 3. Add **Select Photos**. Leave multiple selection off.
 4. Add **Extract Text from Image**. Use the selected photo as its input.
@@ -27,7 +33,7 @@ ScreenPulse reads the clipboard only when you ask it to paste. Copied text can r
 
 ### Send reviewed fields to Apple apps
 
-You can set up each destination separately under **Scanning & Shortcuts**. Choose the destination and copy its exact shortcut name. Create a blank shortcut. Add **Get Dictionary from Input** using **Shortcut Input**. For each key in the table, add **Get Dictionary Value**, select the first dictionary as the input each time and rename the result to the key. Insert these variables in the final action.
+You can set up each destination separately under **Settings → Shortcut setup** when **Apple Shortcuts** is on. Choose the destination and copy its exact shortcut name. Create a blank shortcut. Add **Get Dictionary from Input** using **Shortcut Input**. For each key in the table, add **Get Dictionary Value**, select the first dictionary as the input each time and rename the result to the key. Insert these variables in the final action.
 
 | Shortcut name | Keys | Final action |
 | --- | --- | --- |
@@ -39,7 +45,7 @@ Mark **Details reviewed** on the card, check the date if applicable and save. Op
 
 ### Read Persian and English in ScreenPulse
 
-For **Add photo**, open **Settings → Scanning & Shortcuts → Persian + English**. This uses the browser’s local text reader and works without Shortcuts. It can recognize Persian digits, common field labels and Gregorian dates. Check the result before saving. Enter the Gregorian equivalent of a Solar Hijri date manually.
+**Automatic** reads documents in English first and retries uncertain scans in Persian and English. To force either reader, open **Settings → Help & advanced → Scan language** and choose **English** or **Persian + English**. The local reader works with Apple Shortcuts off. It can recognize Persian digits, common field labels and Gregorian dates. Check the result before saving. Enter the Gregorian equivalent of a Solar Hijri date manually.
 
 ## Adding a card
 
@@ -83,11 +89,11 @@ A boarding pass can show boarding time separately from departure. Check the flig
 
 While ScreenPulse is open and connected, checks run about every 10 minutes on the departure day and into the following day for late flights. ScreenPulse rechecks when you return and stops automatic checks on confirmed cancellation, departure or arrival. There are no closed-app push alerts. Reports are unofficial and can be delayed or unavailable. Always follow the airline’s check-in and boarding instructions.
 
-Find **Reminders & alerts**, **Storage & recovery** and **Help & advanced** in Settings. Open **Inbox → Library tools** for shopping lists, organization rules, duplicates, Recently Deleted and exports.
+Find **Reminders & alerts**, **Storage & backup** and **Help & advanced** in Settings. Open **Inbox → Library tools** for shopping lists, organization rules, duplicates, Recently Deleted and exports.
 
 ## Photo storage
 
-**Settings → Save photo space** is on by default. ScreenPulse reads your selected photo before reducing the size of the copy saved on a card. It tries images of 512 KiB or larger and uses a smaller copy only when that saves at least 10%. Small images, transparent artwork and unsupported conversions keep their original bytes. The photo library and previously saved cards are unchanged. Turn the switch off before importing anything that requires an exact copy. Backups and exports use the copy saved on the card. Import queues can temporarily use the full file until review or analysis finishes.
+**Settings → Storage & backup → Save photo space** is on by default. ScreenPulse reads your selected photo before reducing the size of the copy saved on a card. It tries images of 512 KiB or larger and uses a smaller copy only when that saves at least 10%. Small images, transparent artwork and unsupported conversions keep their original bytes. The photo library and previously saved cards are unchanged. Turn the switch off before importing anything that requires an exact copy. Backups and exports use the copy saved on the card. Import queues can temporarily use the full file until review or analysis finishes.
 
 **Travel** organizes flight, boarding pass and hotel details. Check the departure or check-in date, local time zone, gate, seat and check-out field. An imported time uses the displayed time zone. Check the local departure time before exporting to Calendar.
 
@@ -172,9 +178,9 @@ New photos get a short, editable title based on recognizable subjects, card type
 
 ## Set up offline access and recovery
 
-In **Settings → File backup & restore**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 45 MB of public files including the English and Persian text readers and image recognition models. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
+In **Settings → Storage & backup**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 45 MB of public files including the English and Persian text readers and image recognition models. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
 
-Choose **Create encrypted backup** and save the downloaded file outside this site. Keep the passphrase separately. To restore, use **Choose backup file**, unlock it in the web app, review the counts and confirm the merge. The passphrase cannot be recovered. **Download backup file** creates an unencrypted copy. Both formats include saved pins and can omit photos over the 30 MB encoded image budget. Check the omission notice and keep original photos separately. Today reminds you weekly after a complete file is prepared. Only you can verify where the download was saved.
+Under **Settings → Storage & backup → File backup & restore**, choose **Create encrypted backup** and save the downloaded file outside this site. Keep the passphrase separately. To restore, use **Choose backup file**, unlock it in the web app, review the counts and confirm the merge. The passphrase cannot be recovered. **Download backup file** creates an unencrypted copy. Both formats include saved pins and can omit photos over the 30 MB encoded image budget. Check the omission notice and keep original photos separately. Today reminds you weekly after a complete file is prepared. Only you can verify where the download was saved.
 
 The published app includes local English and optional Persian OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
 
