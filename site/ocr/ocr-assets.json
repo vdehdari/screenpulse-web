@@ -3,10 +3,15 @@
     "tesseract.js": "6.0.1",
     "tesseract.js-core": "6.1.2",
     "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/fas": "1.0.0",
     "@tensorflow/tfjs-core": "4.9.0",
     "@tensorflow/tfjs-tflite": "0.0.1-alpha.10"
   },
   "language": "English",
+  "languages": [
+    "eng",
+    "fas"
+  ],
   "files": [
     {
       "path": "efficientdet-lite0.tflite",
@@ -107,6 +112,21 @@
       "path": "tesseract-core-simd-lstm.wasm",
       "bytes": 2871377,
       "sha256": "187d76742dfc0d8929f0b49a619f145bb6370730776c7bd0d3e20c6b2098808d"
+    },
+    {
+      "path": "fas.traineddata.gz",
+      "bytes": 424507,
+      "sha256": "b5847360e25f646c55449f1fe93eee57d53e406a265ead2374e7320bf0b82025"
+    },
+    {
+      "path": "PERSIAN-DATA-README.md",
+      "bytes": 381,
+      "sha256": "02b101ac43af8b0dba551cadf58c867d1dc863f7527e667defde8900e9f304e2"
+    },
+    {
+      "path": "PERSIAN-DATA-PACKAGE.json",
+      "bytes": 530,
+      "sha256": "5078b77280064cf1205386d080042c1f1dfe315057de2be0201cc0f6bd0995ff"
     },
     {
       "path": "eng.traineddata.gz",
