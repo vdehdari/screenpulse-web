@@ -4,6 +4,43 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
 
+## Use Apple text recognition on iPhone
+
+Open [ScreenPulse](https://vdehdari.github.io/screenpulse-web/) in Safari. For a Home Screen icon, tap **Share → Add to Home Screen**. Use the same browser or Home Screen app for your saved cards. This option needs no computer, developer membership or weekly signing. ScreenPulse remains a web app.
+
+### Try it without setup
+
+1. Open a picture in **Photos**. If Live Text is available, touch and hold a word or tap the Live Text icon. Select the useful text and tap **Copy**.
+2. Return to ScreenPulse. Tap **+ → Paste scan**. If Safari blocks the clipboard, touch and hold the **Scan text** field and choose **Paste**.
+3. Tap **Review scan**, correct the category or fields and tap **Save**. This creates a text card without attaching a photo. For a photo card, use **Add photo** instead.
+
+### Make a reusable scan shortcut
+
+1. Open **Settings → Scanning & Shortcuts** in ScreenPulse. Turn on **iPhone Shortcuts**. Choose **Scan** and tap **Copy name**.
+2. Tap **Create in Shortcuts**, or open Apple’s **Shortcuts** app and tap **+**. Name the shortcut **ScreenPulse Scan** exactly.
+3. Add **Select Photos**. Leave multiple selection off.
+4. Add **Extract Text from Image**. Use the selected photo as its input.
+5. Add **Copy to Clipboard**. Use the extracted text and enable **Local Only** if offered. Save the shortcut.
+6. In ScreenPulse, tap **Today → Run ScreenPulse Scan** and choose a photo. Return to the same ScreenPulse window and tap **Paste scan → Review scan**. If the shortcut link is blocked, run it from Shortcuts directly.
+
+ScreenPulse reads the clipboard only when you ask it to paste. Copied text can remain on the clipboard. Replace it after working with sensitive documents. Recognition depends on device, language and image quality.
+
+### Send reviewed fields to Apple apps
+
+You can set up each destination separately under **Scanning & Shortcuts**. Choose the destination and copy its exact shortcut name. Create a blank shortcut. Add **Get Dictionary from Input** using **Shortcut Input**. For each key in the table, add **Get Dictionary Value**, select the first dictionary as the input each time and rename the result to the key. Insert these variables in the final action.
+
+| Shortcut name | Keys | Final action |
+| --- | --- | --- |
+| ScreenPulse Event | `title`, `start`, `end`, `location` | **Add New Event** with the corresponding fields. Show the compose sheet to confirm local times and alerts. |
+| ScreenPulse Contact | `name`, `phone`, `email`, `company` | **Add New Contact**. Use the full name in First Name and check the compose sheet before saving. |
+| ScreenPulse Reminder | `title`, `alert`, `due` | **Add New Reminder**. Set At Time to `alert`. Put `due` in Notes to keep the original deadline. |
+
+Mark **Details reviewed** on the card, check the date if applicable and save. Open the card and choose **Use Calendar shortcut**, **Use Contacts shortcut** or **Use Reminders shortcut**. Check the preview and tap **Run** only if you trust the shortcut. These links pass the listed fields as JSON text to [Apple Shortcuts](https://support.apple.com/guide/shortcuts/apd624386f42/ios). Photos, the full scan and private notes stay out of the link. ScreenPulse cannot confirm what another app saved. Check for duplicates before repeating. Use **Add to Calendar** for all-day events or to include a calendar alert from the card.
+
+### Read Persian and English in ScreenPulse
+
+For **Add photo**, open **Settings → Scanning & Shortcuts → Persian + English**. This uses the browser’s local text reader and works without Shortcuts. It can recognize Persian digits, common field labels and Gregorian dates. Check the result before saving. Enter the Gregorian equivalent of a Solar Hijri date manually.
+
 ## Adding a card
 
 Tap **+** in any tab and select **Choose photo** or **Scan a card or document**. You can also use **Add photo** on Today. For a text-only card, choose **Write a note**.
@@ -135,11 +172,11 @@ New photos get a short, editable title based on recognizable subjects, card type
 
 ## Set up offline access and recovery
 
-In **Settings → File backup & restore**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 45 MB of public files including the English text reader and image recognition models. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
+In **Settings → File backup & restore**, choose **Make available offline** while connected. Wait for **Available offline** in the browser or Home Screen app you plan to use. The app downloads about 45 MB of public files including the English and Persian text readers and image recognition models. The browser stores your private library separately. Map directions and online price checks still need a connection. Some browsers can grant persistent storage, although clearing website data still removes local data.
 
 Choose **Create encrypted backup** and save the downloaded file outside this site. Keep the passphrase separately. To restore, use **Choose backup file**, unlock it in the web app, review the counts and confirm the merge. The passphrase cannot be recovered. **Download backup file** creates an unencrypted copy. Both formats include saved pins and can omit photos over the 30 MB encoded image budget. Check the omission notice and keep original photos separately. Today reminds you weekly after a complete file is prepared. Only you can verify where the download was saved.
 
-The published app includes local printed-English OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
+The published app includes local English and optional Persian OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
 
 This repository contains only the compiled website in `site/`, licensing notices, a live-site check and its GitHub Pages deployment workflow. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
 
