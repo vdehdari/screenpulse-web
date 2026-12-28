@@ -103,6 +103,8 @@ Search stays in the app and needs no key. Automatic matching sends a general pro
 
 ScreenPulse reads the listing currency for each product variant and also recognizes local price formats. If a page is unreadable or translated titles yield no matches, ScreenPulse tries the same search once in English. To update prices saved before version 1.23.2, open **Watch → Prices**, select your list and tap **Refresh prices**. If the earlier search found nothing, select your saved card and tap **Search stores**.
 
+Tap **View product** next to a price in Watch or the full comparison to open the listing in a new browser tab. Shop results lead to the product on Shop, including its variant ID when available. Check the selected size, colour and final price before buying. Saved and pasted offers show this link when they include a valid HTTPS product address.
+
 **Details & delivery** shows available size and product information. Use **Copy product link** to keep a reference. Without a size filter, ScreenPulse checks up to three leading listings for delivery when searching and loads others on request. **Settings → Shopping & currency** sets the display currency, shipping country and optional tax rate. Rates use the country you choose. Review actual delivery, tax, duties and availability with the seller. Known totals are sorted lowest first, then incomplete listings by item price.
 
 Open a saved photo card and tap **Edit** to use the same category and fields as upload. Changes to search words, brand, size and colour carry over to Watch when you save. Raw scan text stays hidden.
