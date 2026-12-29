@@ -2,7 +2,9 @@
 
 Browser app: https://vdehdari.github.io/screenpulse-web/
 
-On iPhone, open the website in Safari and choose **Share → Add to Home Screen**. No Apple Developer membership or computer connection is required.
+[Illustrated iPhone guide (PDF)](https://vdehdari.github.io/screenpulse-web/iphone.pdf) · [Read the steps on this page](#use-apple-text-recognition-on-iphone)
+
+If a link fails in another app, open Safari and enter `vdehdari.github.io/screenpulse-web/` in the address bar. For the guide, add `iphone.pdf` after the final slash. If you already use the Home Screen icon, open it to see your saved cards. Clearing website data can remove them.
 
 ## Use Apple text recognition on iPhone
 
@@ -184,6 +186,6 @@ Under **Settings → Storage & backup → File backup & restore**, choose **Crea
 
 The published app includes local English and optional Persian OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
 
-This repository contains only the compiled website in `site/`, licensing notices, a live-site check and its GitHub Pages deployment workflow. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
+This repository hosts the compiled website, the illustrated iPhone guide, licensing notices, a live-site check and the GitHub Pages deployment workflow. When refreshing the compiled files in `site/`, preserve the public guide at `site/iphone.pdf` or replace it with the updated public edition. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
 
 `site/build.json` records the source revision, version, build number, base path and build time. The deployment workflow verifies the actual published welcome screen and checks that the bundled fictional receipt is read automatically, filed and available after a reload.
