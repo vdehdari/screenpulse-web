@@ -4,7 +4,7 @@ Browser app: https://vdehdari.github.io/screenpulse-web/
 
 [Watch the one-minute demo](https://vdehdari.github.io/screenpulse-web/videos/) · [با زیرنویس فارسی](https://vdehdari.github.io/screenpulse-web/videos/#fa) · [Widescreen](https://vdehdari.github.io/screenpulse-web/videos/#wide) · [Price Watch in 15 seconds](https://vdehdari.github.io/screenpulse-web/videos/#watch)
 
-Choose **Settings → Watch demo video** in ScreenPulse. The player opens the full film, or the captioned edition when the app language is Persian. Switch editions or download an MP4 in the player. Videos stream on demand and use sample prices and flight data. [Browse the public files](site/videos/).
+Choose **Settings → Watch demo video** in ScreenPulse. The player opens the full film, or the captioned edition when the app language is Persian. All four videos stream at 720p. **Open video** plays the mobile file directly. **Download MP4** saves the original edition, including the Full HD copies of the three English edits. Videos stream on demand and use sample prices and flight data. [Browse the public files](site/videos/).
 
 [Illustrated iPhone guide (PDF)](https://vdehdari.github.io/screenpulse-web/iphone.pdf) · [Read the steps on this page](#use-apple-text-recognition-on-iphone)
 

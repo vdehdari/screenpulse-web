@@ -32,8 +32,9 @@ nav a::before{content:"";flex:none;width:0;height:0;border:7px solid transparent
 nav a[aria-current]{background:#5d44bf;border-color:#5d44bf;color:white}
 nav a[aria-current]::before{border-left-color:#deff7a}
 time{margin-left:auto;font:600 14px system-ui;font-variant-numeric:tabular-nums}
-.links{margin:10px 4px 0}
+.links{margin:10px 4px 0;flex-wrap:wrap;gap:0 10px}
 .links a{min-height:44px;font-size:14px}
+@media(max-width:365px){.links a{font-size:12px}}
 p{margin:6px 4px;color:#66617b;font-size:13px}
 #error{color:#ae2944;font-size:15px}
 main.wide{display:block}
@@ -64,18 +65,20 @@ main.wide{display:block}
 </header>
 <main>
   <div class="stage">
-    <video controls playsinline preload="metadata" poster="cover.jpg" aria-label="ScreenPulse demo"></video>
+    <noscript>Choose a video below to play it directly.</noscript>
   </div>
   <section>
     <h1>ScreenPulse <em>in action</em></h1>
     <nav aria-label="Demo videos">
-      <a data-clip="full" href="screenpulse-60s.mp4">Full demo <time datetime="PT1M">1:00</time></a>
+      <a data-clip="full" href="screenpulse-60s-720p.mp4" data-original="screenpulse-60s.mp4">Full demo <time datetime="PT1M">1:00</time></a>
       <a data-clip="fa" href="screenpulse-fa-60s.mp4"><span lang="fa" dir="rtl">با زیرنویس فارسی</span> <time datetime="PT1M">1:00</time></a>
-      <a data-clip="wide" href="screenpulse-wide-60s.mp4">Widescreen <time datetime="PT1M">1:00</time></a>
-      <a data-clip="watch" href="screenpulse-story-15s.mp4">Price Watch <time datetime="PT15S">0:15</time></a>
+      <a data-clip="wide" href="screenpulse-wide-60s-720p.mp4" data-original="screenpulse-wide-60s.mp4">Widescreen <time datetime="PT1M">1:00</time></a>
+      <a data-clip="watch" href="screenpulse-story-15s-720p.mp4" data-original="screenpulse-story-15s.mp4">Price Watch <time datetime="PT15S">0:15</time></a>
     </nav>
-    <p id="error" role="alert" hidden>Couldn’t play the video. Check your connection or download the MP4.</p>
+    <p id="retry" role="status" hidden>Retrying video…</p>
+    <p id="error" role="alert" hidden>Playback failed. Tap Open video to try the MP4 directly.</p>
     <div class="links">
+      <a id="direct" href="screenpulse-60s-720p.mp4">Open video</a>
       <a id="save" href="screenpulse-60s.mp4" download>Download MP4<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M9 2v10m-5-5 5 5 5-5M3 16h12"/></svg></a>
       <a href="https://github.com/vdehdari/screenpulse-web/tree/main/site/videos">GitHub<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M4 4h10v10"/></svg></a>
     </div>
@@ -83,41 +86,73 @@ main.wide{display:block}
   </section>
 </main>
 <script>
-const player = document.querySelector('video');
+const stage = document.querySelector('.stage');
 const choices = [...document.querySelectorAll('nav a')];
 const error = document.querySelector('#error');
-function select(link, play) {
-  error.hidden = true;
+const retry = document.querySelector('#retry');
+function select(link) {
+  retry.hidden = error.hidden = true;
   for (const option of choices) option.removeAttribute('aria-current');
   link.setAttribute('aria-current', 'true');
-  document.querySelector('main').classList.toggle('wide', link.dataset.clip === 'wide');
-  document.querySelector('#save').href = link.href;
-  player.setAttribute('aria-label', link.innerText.trim());
-  if (link.dataset.clip === 'wide') player.removeAttribute('poster');
-  else player.poster = 'cover.jpg';
-  player.replaceChildren();
-  player.src = link.href;
-  if (link.dataset.clip !== 'fa') {
-    for (const [code,label] of [['en','English'],['fa','فارسی']]) {
-      const track = document.createElement('track');
-      track.kind = 'subtitles';
-      track.srclang = code;
-      track.label = label;
-      track.src = 'film-' + (link.dataset.clip === 'watch' ? 15 : 60) + '.' + code + '.vtt';
-      player.append(track);
+  const clip = link.dataset.clip;
+  document.querySelector('main').classList.toggle('wide', clip === 'wide');
+  document.querySelector('#direct').href = link.href;
+  document.querySelector('#save').href = new URL(link.dataset.original || link.href, document.baseURI).href;
+
+  // Separate elements keep a delayed error from the previous clip out of this one.
+  function load(source, retrying) {
+    const player = document.createElement('video');
+    player.controls = player.playsInline = true;
+    player.preload = 'metadata';
+    player.setAttribute('aria-label', link.innerText.trim());
+    if (clip !== 'wide') player.poster = 'cover.jpg';
+    player.addEventListener('loadedmetadata', () => {
+      if (!stage.contains(player)) return;
+      retry.hidden = true;
+      if (clip === 'fa' || retrying) return;
+      // Start with only H.264 and AAC. Add selectable captions after video setup.
+      for (const [code,label] of [['en','English'],['fa','فارسی']]) {
+        const track = document.createElement('track');
+        track.kind = 'subtitles';
+        track.srclang = code;
+        track.label = label;
+        track.src = 'film-' + (clip === 'watch' ? 15 : 60) + '.' + code + '.vtt';
+        player.append(track);
+      }
+    }, {once:true});
+    player.addEventListener('error', () => {
+      if (!stage.contains(player)) return;
+      if (retrying) {
+        retry.hidden = true;
+        error.hidden = false;
+        return;
+      }
+      // Keep Safari's native range loading. Retry once with a fresh URL and no text tracks.
+      retry.hidden = false;
+      const fresh = new URL(link.href);
+      fresh.searchParams.set('retry', String(Date.now()));
+      load(fresh.href, true);
+    }, {once:true});
+    const old = stage.querySelector('video');
+    stage.replaceChildren(player);
+    if (old) {
+      old.pause();
+      old.removeAttribute('src');
+      old.load();
     }
+    player.src = source;
+    player.play().catch(() => { /* Native Play remains available if autoplay is blocked. */ });
   }
-  if (play) player.play().catch(() => { /* Keep native controls available if autoplay is blocked. */ });
+  load(link.href, false);
 }
-player.addEventListener('error', () => {error.hidden = false;});
 for (const link of choices) link.addEventListener('click', event => {
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
   history.replaceState(null, '', '#' + link.dataset.clip);
-  select(link, true);
+  select(link);
 });
 function openSelection() {
-  select(choices.find(link => '#' + link.dataset.clip === location.hash) || choices[0], true);
+  select(choices.find(link => '#' + link.dataset.clip === location.hash) || choices[0]);
 }
 window.addEventListener('hashchange', openSelection);
 openSelection();
