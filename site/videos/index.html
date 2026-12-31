@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f5fb">
+<meta name="referrer" content="no-referrer">
+<title>ScreenPulse in action</title>
+<link rel="icon" href="../app-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5fb;color:#26223d;font:16px/1.4 system-ui,sans-serif}
+header,main{max-width:1000px;margin:auto;padding:0 24px}
+header,.brand,.links,a{display:flex;align-items:center;gap:10px}
+header,.links{justify-content:space-between}
+header{padding-block:22px}
+.brand{font-size:19px;font-weight:750;letter-spacing:-.6px}
+.brand img{border-radius:10px}
+a{color:#5538b1;font-size:15px;font-weight:650;text-decoration:none}
+a:hover{text-decoration:underline}
+a svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+a:focus-visible{outline:3px solid #8563f8;outline-offset:3px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(28px,6vw,78px);padding-block:16px 40px}
+.stage{background:#18132e;border-radius:24px;overflow:hidden;box-shadow:0 16px 42px #30206824;width:min(100%,42vh);width:min(100%,42svh);justify-self:center;aspect-ratio:9/16}
+video{display:block;width:100%;height:100%;object-fit:contain}
+h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.05em;line-height:1.03;margin:0 0 24px}
+h1 em{font-family:Georgia,serif;font-weight:400;color:#6142c7}
+nav{display:grid;gap:9px}
+nav a{padding:13px 16px;background:white;color:inherit;border:1px solid #e2deef;border-radius:16px;min-height:56px}
+nav a:hover{border-color:#7760d3;text-decoration:none}
+nav a::before{content:"";flex:none;width:0;height:0;border:7px solid transparent;border-left:11px solid #7967bc;border-right:none}
+nav a[aria-current]{background:#5d44bf;border-color:#5d44bf;color:white}
+nav a[aria-current]::before{border-left-color:#deff7a}
+time{margin-left:auto;font:600 14px system-ui;font-variant-numeric:tabular-nums}
+.links{margin:10px 4px 0}
+.links a{min-height:44px;font-size:14px}
+p{margin:6px 4px;color:#66617b;font-size:13px}
+#error{color:#ae2944;font-size:15px}
+main.wide{display:block}
+.wide .stage{width:100%;aspect-ratio:16/9}
+.wide section{margin:24px auto 0}
+.wide h1{font-size:32px}
+.wide nav{grid-template-columns:repeat(2,1fr)}
+@media(max-width:720px){
+ header,main{max-width:520px;padding-inline:16px}
+ header{padding-block:12px}
+ main{display:block;padding-top:0}
+ .stage{margin:auto;width:min(100%,31vh);width:min(100%,31svh);border-radius:16px}
+ section,.wide section{margin:18px auto 0}
+ h1,.wide h1{font-size:26px;margin:0 0 13px}
+ nav,.wide nav{grid-template-columns:1fr 1fr;gap:7px}
+ nav a{font-size:14px;flex-wrap:wrap;gap:5px 8px;padding:10px;line-height:1.2;border-radius:12px}
+ nav a::before{border-width:5px 0 5px 8px}
+ time{font-size:12px;margin:0 0 0 16px;flex-basis:100%;opacity:.85}
+ .links{margin-top:4px}
+}
+@media(max-width:365px){nav a{font-size:12px;gap:4px;padding:8px}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="../app-icon.png" width="34" height="34" alt="">ScreenPulse</div>
+  <a href="../">Open app<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M4 4h10v10"/></svg></a>
+</header>
+<main>
+  <div class="stage">
+    <video controls playsinline preload="metadata" poster="cover.jpg" aria-label="ScreenPulse demo"></video>
+  </div>
+  <section>
+    <h1>ScreenPulse <em>in action</em></h1>
+    <nav aria-label="Demo videos">
+      <a data-clip="full" href="screenpulse-60s.mp4">Full demo <time datetime="PT1M">1:00</time></a>
+      <a data-clip="fa" href="screenpulse-fa-60s.mp4"><span lang="fa" dir="rtl">با زیرنویس فارسی</span> <time datetime="PT1M">1:00</time></a>
+      <a data-clip="wide" href="screenpulse-wide-60s.mp4">Widescreen <time datetime="PT1M">1:00</time></a>
+      <a data-clip="watch" href="screenpulse-story-15s.mp4">Price Watch <time datetime="PT15S">0:15</time></a>
+    </nav>
+    <p id="error" role="alert" hidden>Couldn’t play the video. Check your connection or download the MP4.</p>
+    <div class="links">
+      <a id="save" href="screenpulse-60s.mp4" download>Download MP4<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M9 2v10m-5-5 5 5 5-5M3 16h12"/></svg></a>
+      <a href="https://github.com/vdehdari/screenpulse-web/tree/main/site/videos">GitHub<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M4 14 14 4M4 4h10v10"/></svg></a>
+    </div>
+    <p>English audio · Sample prices and flight status</p>
+  </section>
+</main>
+<script>
+const player = document.querySelector('video');
+const choices = [...document.querySelectorAll('nav a')];
+const error = document.querySelector('#error');
+function select(link, play) {
+  error.hidden = true;
+  for (const option of choices) option.removeAttribute('aria-current');
+  link.setAttribute('aria-current', 'true');
+  document.querySelector('main').classList.toggle('wide', link.dataset.clip === 'wide');
+  document.querySelector('#save').href = link.href;
+  player.setAttribute('aria-label', link.innerText.trim());
+  if (link.dataset.clip === 'wide') player.removeAttribute('poster');
+  else player.poster = 'cover.jpg';
+  player.replaceChildren();
+  player.src = link.href;
+  if (link.dataset.clip !== 'fa') {
+    for (const [code,label] of [['en','English'],['fa','فارسی']]) {
+      const track = document.createElement('track');
+      track.kind = 'subtitles';
+      track.srclang = code;
+      track.label = label;
+      track.src = 'film-' + (link.dataset.clip === 'watch' ? 15 : 60) + '.' + code + '.vtt';
+      player.append(track);
+    }
+  }
+  if (play) player.play().catch(() => { /* Keep native controls available if autoplay is blocked. */ });
+}
+player.addEventListener('error', () => {error.hidden = false;});
+for (const link of choices) link.addEventListener('click', event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(null, '', '#' + link.dataset.clip);
+  select(link, true);
+});
+function openSelection() {
+  select(choices.find(link => '#' + link.dataset.clip === location.hash) || choices[0], true);
+}
+window.addEventListener('hashchange', openSelection);
+openSelection();
+</script>
+</body>
+</html>
