@@ -2,6 +2,10 @@
 
 Browser app: https://vdehdari.github.io/screenpulse-web/
 
+[Watch the one-minute demo](https://vdehdari.github.io/screenpulse-web/videos/) · [با زیرنویس فارسی](https://vdehdari.github.io/screenpulse-web/videos/#fa) · [Widescreen](https://vdehdari.github.io/screenpulse-web/videos/#wide) · [Price Watch in 15 seconds](https://vdehdari.github.io/screenpulse-web/videos/#watch)
+
+Choose **Settings → Watch demo video** in ScreenPulse. The player opens the full film, or the captioned edition when the app language is Persian. Switch editions or download an MP4 in the player. Videos stream on demand and use sample prices and flight data. [Browse the public files](site/videos/).
+
 [Illustrated iPhone guide (PDF)](https://vdehdari.github.io/screenpulse-web/iphone.pdf) · [Read the steps on this page](#use-apple-text-recognition-on-iphone)
 
 If a link fails in another app, open Safari and enter `vdehdari.github.io/screenpulse-web/` in the address bar. For the guide, add `iphone.pdf` after the final slash. If you already use the Home Screen icon, open it to see your saved cards. Clearing website data can remove them.
@@ -186,6 +190,6 @@ Under **Settings → Storage & backup → File backup & restore**, choose **Crea
 
 The published app includes local English and optional Persian OCR, explicit camera/photo capture, reviewed contact/calendar files, manual file backups, browser passcode controls and visible-page reminders. Open **Settings → Help & advanced → Browser features & alternatives** for instructions and platform differences. Apple-only services are replaced by these browser paths; browser storage is not encrypted by the screen passcode and does not automatically synchronize between devices.
 
-This repository hosts the compiled website, the illustrated iPhone guide, licensing notices, a live-site check and the GitHub Pages deployment workflow. When refreshing the compiled files in `site/`, preserve the public guide at `site/iphone.pdf` or replace it with the updated public edition. Development source, native/server code, signing credentials, advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
+This repository hosts the compiled website, the four finished demo clips with their player, the illustrated iPhone guide, licensing notices, a live-site check and the GitHub Pages deployment workflow. When refreshing the compiled files in `site/`, preserve the public guide at `site/iphone.pdf` or replace it with the updated public edition. Development source, native/server code, signing credentials, editable advertising projects and personal captures remain separate. The public website does not upload your images for OCR.
 
 `site/build.json` records the source revision, version, build number, base path and build time. The deployment workflow verifies the actual published welcome screen and checks that the bundled fictional receipt is read automatically, filed and available after a reload.
