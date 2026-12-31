@@ -180,6 +180,12 @@ ScreenPulse checks for updates when you open the web app, return to it or reconn
 
 ## Review photo titles
 
+Choose **Add photo** from Today or Inbox. When there is little readable text, the app can suggest a name and category from the picture. Try **One card** with a clothing photo and a close-up of its label. Removing the label drops details that only came from that photo. You can edit the name and choose another category before saving.
+
+Photo recognition runs in your browser. A picture alone cannot establish an exact brand or price. Selecting Product or comparing prices can send search terms to shopping services. Your photos stay on your device. If the text reader is unavailable, try **Read image text** again when connected.
+
+When the same photo matches a card with a different category you confirmed earlier, **Use previous category** applies just that choice. **Keep another copy** is still required to save a duplicate.
+
 New photos get a short, editable title based on recognizable subjects, card type and dates or location markers. The app keeps recognized text available for review and search. It never uses an arbitrary line of that text as the photo title. For unclear scenes, a small visual model runs in your browser. A row of vehicles can suggest parking. Check the suggestion and add a sign photo if the garage or level is missing. You can tap **Rename** before saving. On an existing photo, use **Rename card** or choose **Remember parking** on a simple product or note to correct the category and remove a mistaken price. The app leaves saved cards unchanged until you confirm.
 
 ## Set up offline access and recovery
