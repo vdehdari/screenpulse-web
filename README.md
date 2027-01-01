@@ -182,7 +182,7 @@ ScreenPulse checks for updates when you open the web app, return to it or reconn
 
 Choose **Add photo** from Today or Inbox. When there is little readable text, the app can suggest a name and category from the picture. Try **One card** with a clothing photo and a close-up of its label. Removing the label drops details that only came from that photo. You can edit the name and choose another category before saving.
 
-If a clothing photo has a mix of stray letters and street abbreviations, ScreenPulse checks for a plausible street name before suggesting **Place**. Several angles can help identify a jacket. To correct an older card, choose **Product**, check the suggested name and save. Apple Shortcuts are optional.
+Clothing photos can suggest **Product** even without a readable label. For a jacket, include the shoulders and front opening in one view. You can combine a full view and a close-up in either order. ScreenPulse checks the shape of the garment and stitching, and filters out stray marks that can resemble an address. To correct an older card, choose **Product**, check the suggested name and save. Apple Shortcuts are optional.
 
 Photo recognition runs in your browser. A picture alone cannot establish an exact brand or price. Selecting Product or comparing prices can send search terms to shopping services. Your photos stay on your device. If the text reader is unavailable, try **Read image text** again when connected.
 
